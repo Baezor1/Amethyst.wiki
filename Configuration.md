@@ -1,1 +1,0 @@
-Information on how to configure Amethyst is found here!
